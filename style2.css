@@ -1,0 +1,11 @@
+input:valid {
+    background-color: lightskyblue;
+}
+input:invalid {
+    border: 2px solid brown;
+}
+input:in-range { font-weight: bold; }
+input:out-of-range {
+    color: blue;
+    outline: 3px solid gray;
+}
